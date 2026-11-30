@@ -96,7 +96,7 @@ The initial application is a local, single-shop, single-user web application. It
 
 ### 4.6 Dashboard, Restock Recommendations, Reports, and CSV
 
-These final-target features have since been implemented in the application. Their definitions below describe the expected behavior; current limitations and the outstanding quality gate are recorded in the root README and `docs/PRE_PHASE_12_REVIEW.md`.
+These final-target features have since been implemented in the application. Their definitions below describe the expected behavior; current limitations are recorded in the root README, and the completed quality gate is recorded in `docs/PHASE_12_TESTING_AND_SECURITY_REVIEW.md`.
 
 - **FR-REP-01:** Dashboard metrics must be derived from saved records, not hard-coded totals.
 - **FR-REP-02:** Sales revenue is calculated from saved sale-line quantities and sale-price snapshots for the selected period.

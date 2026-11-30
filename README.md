@@ -137,7 +137,7 @@ ChatGPT assisted with planning, drafting, code refinement, testing, documentatio
 
 ## CS50x final submission
 
-The project video is available at [WarungWise Video Demo](https://youtu.be/HF2imtIXL9w). It presents the WarungWise interface and its inventory-management workflows. This repository includes the project source code, setup instructions, technical design decisions, and tests. Before submitting, the author should verify that the video and its embedding are accessible to course staff, review the academic-integrity disclosures, and complete any outstanding manual checks.
+The project video is available at [WarungWise Video Demo](https://youtu.be/HF2imtIXL9w). It presents the WarungWise interface and its inventory-management workflows. This repository includes the project source code, setup instructions, technical design decisions, and tests. Before submitting, the author should verify that the video and its embedding are accessible to course staff, and review the academic-integrity disclosures.
 
 After completing the video form in Step 1, submit the project code from the directory containing this README and the application files using:
 

@@ -1,7 +1,7 @@
 # WarungWise — Phase 4: Backend Foundation
 
 **Phase:** 4 — Backend Foundation  
-**Status:** Foundation files committed; local runtime verification remains pending  
+**Status:** Complete — foundation files committed and verified locally and in CI  
 **Related documents:** [Project Brief](PROJECT_BRIEF.md) · [Requirements and User Flows](REQUIREMENTS_AND_USER_FLOWS.md) · [Database Design](DATABASE_DESIGN.md)
 
 ## 1. Phase Objective
