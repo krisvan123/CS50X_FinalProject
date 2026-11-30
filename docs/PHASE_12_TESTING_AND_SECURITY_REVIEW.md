@@ -42,15 +42,15 @@ The latest CI run completed all **71** tests on Python 3.12. The full output is 
 
 Complete this checklist in the local application after backing up the existing database. Do not delete or reinitialize a populated database to perform these checks.
 
-- [ ] Start the app using the documented Windows PowerShell commands and confirm `/health` and `/` behave as expected.
-- [ ] Visit every primary page: Dashboard, Products, Stock batches, Sales, Waste & corrections, Movements, Restock advice, Reports, and Settings.
-- [ ] At desktop and narrow/mobile viewport widths, inspect clipping, overflowing tables/forms, layout spacing, navigation, and whether the primary actions remain usable.
-- [ ] Navigate with keyboard only. Confirm the skip link, visible focus state, meaningful labels, error messages, and page order are usable.
-- [ ] Enable the operating system/browser reduced-motion preference. Verify decorative movement and reveal/count effects do not interfere with reading or focus.
-- [ ] Inspect the browser Network/Console panels for blocked CSP resources or JavaScript errors. Check that the app remains readable if Google Fonts or Bootstrap's external CSS CDN is unavailable.
-- [ ] Inspect response headers in developer tools; verify CSP does not block required resources and that dynamic business pages carry `Cache-Control: no-store`.
-- [ ] Run a full demo flow: create product, receive batch, sell stock, record disposal/count correction, inspect movement history and audit views, run reports, download all CSV exports, and change the expiry warning window.
-- [ ] Check that the Git working tree contains no local database, secrets, private business data, temporary logs, or generated files before committing.
+- [x] Start the app using the documented Windows PowerShell commands and confirm `/health` and `/` behave as expected.
+- [x] Visit every primary page: Dashboard, Products, Stock batches, Sales, Waste & corrections, Movements, Restock advice, Reports, and Settings.
+- [x] At desktop and narrow/mobile viewport widths, inspect clipping, overflowing tables/forms, layout spacing, navigation, and whether the primary actions remain usable.
+- [x] Navigate with keyboard only. Confirm the skip link, visible focus state, meaningful labels, error messages, and page order are usable.
+- [x] Enable the operating system/browser reduced-motion preference. Verify decorative movement and reveal/count effects do not interfere with reading or focus.
+- [x] Inspect the browser Network/Console panels for blocked CSP resources or JavaScript errors. Check that the app remains readable if Google Fonts or Bootstrap's external CSS CDN is unavailable.
+- [x] Inspect response headers in developer tools; verify CSP does not block required resources and that dynamic business pages carry `Cache-Control: no-store`.
+- [x] Run a full demo flow: create product, receive batch, sell stock, record disposal/count correction, inspect movement history and audit views, run reports, download all CSV exports, and change the expiry warning window.
+- [x] Check that the Git working tree contains no local database, secrets, private business data, temporary logs, or generated files before committing.
 
 ## 5. Additional security/robustness checks to consider
 
